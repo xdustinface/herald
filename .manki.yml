@@ -8,5 +8,10 @@ instructions: |
 memory:
   enabled: true
 models:
-  reviewer: claude-sonnet-4-6
   judge: claude-opus-4-6
+
+review:
+  groups:
+    trivial: [claude-sonnet-4-6]
+    solo: [claude-sonnet-4-6]
+    full: [claude-sonnet-4-6, claude-opus-4-6]
